@@ -3,20 +3,14 @@ public:
     int maximumWealth(vector<vector<int>>& accounts) {
         int n = accounts.size();
         int m = accounts[0].size();
-
-        int ans = 0;
-        int maxi = 0;
-        
+        vector<int> ans(n);
         for(int i=0;i<n;i++){
             for(int j=0;j<m;j++){
-                ans += accounts[i][j];
+                ans[i] += accounts[i][j];
             }
-            maxi = max(maxi,ans);
-            ans = 0;
-
         }
-        return maxi;
-        
+        sort(ans.begin() , ans.end());
+        return ans[ans.size() - 1];
         
     }
 };
