@@ -8,7 +8,7 @@ public:
         }
             while(x != 0){
 
-                long long ld = x % 10;
+                int ld = x % 10;
                 ans = ans * 10 + ld;
                 x /= 10;
         }
