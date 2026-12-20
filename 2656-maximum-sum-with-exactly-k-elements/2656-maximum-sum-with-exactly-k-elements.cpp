@@ -6,9 +6,7 @@ public:
         int ans = 0;
         for(int i=0;i<k;i++){
             ans += nums[(n - 1)] + i;
-
         }
         return ans;
-        
     }
 };
