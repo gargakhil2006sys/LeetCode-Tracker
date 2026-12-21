@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0344-reverse-string](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0344-reverse-string) |
 ## Binary Search
 |  |
 | ------- |
@@ -63,4 +64,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0561-array-partition) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
