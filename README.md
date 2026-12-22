@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1929-concatenation-of-array) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 ## Hash Table
 |  |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1929-concatenation-of-array) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Two Pointers
 |  |
 | ------- |
@@ -72,4 +74,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0344-reverse-string) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/2011-final-value-of-variable-after-performing-operations) |
 <!---LeetCode Topics End-->
