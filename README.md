@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1920-build-array-from-permutation) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0628-maximum-product-of-three-numbers) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Simulation
 |  |
 | ------- |
@@ -75,4 +77,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0344-reverse-string](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0344-reverse-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/2011-final-value-of-variable-after-performing-operations) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 <!---LeetCode Topics End-->
