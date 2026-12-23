@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0009-palindrome-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0628-maximum-product-of-three-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1925-count-square-sum-triples](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1925-count-square-sum-triples) |
 ## Sorting
 |  |
 | ------- |
@@ -82,4 +83,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+## Enumeration
+|  |
+| ------- |
+| [1925-count-square-sum-triples](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1925-count-square-sum-triples) |
 <!---LeetCode Topics End-->
