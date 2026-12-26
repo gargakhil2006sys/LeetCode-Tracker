@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1512-number-of-good-pairs) |
 | [1534-count-good-triplets](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1534-count-good-triplets) |
 | [1672-richest-customer-wealth](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1672-richest-customer-wealth) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1920-build-array-from-permutation](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0628-maximum-product-of-three-numbers) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1913-maximum-product-difference-between-two-pairs) |
 ## Simulation
 |  |
 | ------- |
@@ -93,4 +95,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1534-count-good-triplets](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1534-count-good-triplets) |
 | [1925-count-square-sum-triples](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1925-count-square-sum-triples) |
+## Quicksort
+|  |
+| ------- |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1913-maximum-product-difference-between-two-pairs) |
 <!---LeetCode Topics End-->
