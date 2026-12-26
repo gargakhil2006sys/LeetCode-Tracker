@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1512-number-of-good-pairs) |
 | [1534-count-good-triplets](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1534-count-good-triplets) |
+| [1646-get-maximum-in-generated-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1646-get-maximum-in-generated-array) |
 | [1672-richest-customer-wealth](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1672-richest-customer-wealth) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1920-build-array-from-permutation](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1920-build-array-from-permutation) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1646-get-maximum-in-generated-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1646-get-maximum-in-generated-array) |
 | [1920-build-array-from-permutation](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/2011-final-value-of-variable-after-performing-operations) |
