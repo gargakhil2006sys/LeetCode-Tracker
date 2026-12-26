@@ -2,7 +2,6 @@ class Solution {
 public:
     int maxProductDifference(vector<int>& nums) {
         int n = nums.size();
-
         int max = 0;
         int smax = 0;
         int maxIndex = -1;
@@ -40,3 +39,19 @@ public:
         return ((max * smax) - (min * smin));
     }
 };
+//Second Approach with O(n log n) Time complexity
+class Solution {
+public:
+    int maxProductDifference(vector<int>& nums) {
+        int n = nums.size();
+        sort(nums.begin() , nums.end());
+        return abs((nums[0] * nums[1]) - (nums[n-2] * nums[n-1]));
+    }
+};
+//But this soln came to my mind first acc to me this is easier as compared to 1st approach
+
+
+
+
+
+
