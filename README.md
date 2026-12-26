@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1470-shuffle-the-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1480-running-sum-of-1d-array) |
+| [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1512-number-of-good-pairs](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1512-number-of-good-pairs) |
 | [1534-count-good-triplets](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1534-count-good-triplets) |
 | [1646-get-maximum-in-generated-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1646-get-maximum-in-generated-array) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0628-maximum-product-of-three-numbers) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1913-maximum-product-difference-between-two-pairs) |
 ## Simulation
 |  |
