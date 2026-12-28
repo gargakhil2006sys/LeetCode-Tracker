@@ -8,6 +8,6 @@ public:
         for(int i=0;i<n;i++){
             sum += nums[i];
         }
-        return arrsum - sum;        
+        return arrsum - sum;
     }
 };
