@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0001-two-sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0485-max-consecutive-ones) |
 | [0561-array-partition](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0628-maximum-product-of-three-numbers) |
@@ -31,12 +32,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0001-two-sum) |
+| [0268-missing-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1512-number-of-good-pairs) |
 ## Math
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0009-palindrome-number) |
+| [0268-missing-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0628-maximum-product-of-three-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1512-number-of-good-pairs) |
@@ -44,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0268-missing-number) |
 | [0561-array-partition](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0628-maximum-product-of-three-numbers) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -66,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0268-missing-number) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -103,4 +108,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1913-maximum-product-difference-between-two-pairs) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
