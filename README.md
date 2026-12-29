@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/2656-maximum-sum-with-exactly-k-elements) |
+| [2733-neither-minimum-nor-maximum](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/2733-neither-minimum-nor-maximum) |
 ## Hash Table
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1913-maximum-product-difference-between-two-pairs) |
+| [2733-neither-minimum-nor-maximum](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/2733-neither-minimum-nor-maximum) |
 ## Simulation
 |  |
 | ------- |
