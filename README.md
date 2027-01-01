@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0053-maximum-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0485-max-consecutive-ones) |
 | [0561-array-partition](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0561-array-partition) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0628-maximum-product-of-three-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
