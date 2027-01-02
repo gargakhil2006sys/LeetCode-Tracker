@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0485-max-consecutive-ones) |
 | [0561-array-partition](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0628-maximum-product-of-three-numbers) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0268-missing-number) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/1512-number-of-good-pairs) |
 ## Math
@@ -130,4 +132,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0053-maximum-subarray) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/gargakhil2006sys/LeetCode-Tracker/tree/master/0961-n-repeated-element-in-size-2n-array) |
 <!---LeetCode Topics End-->
